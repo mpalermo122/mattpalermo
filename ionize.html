@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ionize — Matthew Palermo</title>
+<meta name="description" content="Level design breakdown of Ionize, a 5-level 2D platformer built in Construct 3 — process, iteration, and design intent behind Level 2's progressive difficulty.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ionize — Matthew Palermo">
+<meta property="og:description" content="Level design breakdown of Ionize, a 5-level 2D platformer built in Construct 3 — process, iteration, and design intent behind Level 2's progressive difficulty.">
+<meta property="og:image" content="assets/images/ionize_portfolio_1.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ionize — Matthew Palermo">
+<meta name="twitter:description" content="Level design breakdown of Ionize, a 5-level 2D platformer built in Construct 3 — process, iteration, and design intent behind Level 2's progressive difficulty.">
+<meta name="twitter:image" content="assets/images/ionize_portfolio_1.png">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="identity">
+      <span class="name">Matthew Palermo</span>
+      <span class="title">Level Designer</span>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">About Me</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="resume-link" href="assets/Matthew-Palermo-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<div class="project-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html#projects">← All Projects</a></div>
+    <h1>Ionize</h1>
+    <p class="role-line">Level Designer · 2 Team Members · Construct 3</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="detail-grid">
+    <div class="hero-shot"><img src="assets/images/ionize_portfolio_1.png" alt="Ionize main level screenshot"></div>
+    <aside class="meta-panel">
+      <dl>
+        <dt>Team Size</dt>
+        <dd>1 Designer | 2 Members Total</dd>
+
+        <dt>Engine</dt>
+        <dd>Construct 3</dd>
+
+        <dt>My Core Skills Used</dt>
+        <dd>Grayboxing, bubble diagrams, flow, encounter design.</dd>
+
+        <dt>Project Type</dt>
+        <dd>Professional</dd>
+
+        <dt>Goal</dt>
+        <dd>Create 5 increasingly complex levels, introducing the player to a new mechanic early on before expanding on it through new combinations of progression.</dd>
+      </dl>
+    </aside>
+  </div>
+
+  <!-- ===== WHAT I DID ===== -->
+  <div class="process-block">
+    <span class="block-label label-did">What I Did</span>
+    <h3>Progressive Difficulty</h3>
+    <p>
+      I designed the layouts for all 5 levels, each introducing one new mechanic before adding increasingly complex combinations with what came before. For example, level 2 is shown throughout this page and it centers on a tall branching shaft. The player picks a path upwards through separate platforming rooms, each with a coin trail marking the riskier optional route. Every level tells the player its mechanic from the start before asking them to apply it under tighter constraints as the level progresses.
+    </p>
+  </div>
+
+  <!-- ===== WHAT I WAS TRYING TO COMMUNICATE (INTENT) ===== -->
+  <div class="process-block">
+    <span class="block-label label-intent">Design Intent</span>
+    <h3>What I Was Going For</h3>
+    <p>
+      I was trying to create two different moods in the same level. The opening plays semi-linearly; the player moves through the branching shaft at their own pace with coin trails rewarding more precise platforming. Past the checkpoint, the level becomes a tighter hazard-lined loop and the mood flips. A timer starts and players rush into precise, high-speed platforming with no room to explore alternate routes. The shift from open branching paths to a closed timed loop is the core of the level's pacing.
+    </p>
+    <div class="single-frame" style="aspect-ratio: 972/862;"><img src="assets/images/ionize_final_annotated.png" alt="Level 2 layout analysis showing the semi-linear opening section and the meltdown section starting at the checkpoint">
+    </div>
+  </div>
+
+  <!-- ===== PROCESS & ITERATION ===== -->
+  <div class="process-block">
+    <span class="block-label label-iteration">Process &amp; Iteration</span>
+    <h3>How It Evolved</h3>
+    <p>
+      One important concept of the process is to make sure every component of this level has a purpose relative to the goals
+      of the game. For example, we wanted to encourage repeated playthroughs due to this game being extremely short in length,
+      but we also want to keep the verticality intact. While the game is a simple 2D platformer with the goal of
+      reaching the end, it was important to keep linearity in vertical sections going upwards, while allowing for some 
+      freedom going down. Most often moving upwards requires precise, tight platforming while moving down necessitates
+      speed. This same shift repeats across all 5 levels, and giving the player options without much time to think adds to the tension of the game.
+    </p>
+    <div class="image-pair">
+      <figure>
+        <div class="frame" style="aspect-ratio: 1.9/1;"><img src="assets/images/ionize_left.png" alt="First draft of level 2, showing nonlinear vertical sections"></div>
+        <figcaption>First draft of level 2 - contains various nonlinear vertical sections.</figcaption>
+      </figure>
+      <figure>
+        <div class="frame" style="aspect-ratio: 1.9/1;"><img src="assets/images/ionize_right.png" alt="Updated draft of level 2, showing linear vertical sections and horizontal puzzles"></div>
+        <figcaption>Updated draft of level 2 - contains linear vertical sections with somewhat various horizontal puzzles.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- ===== WHAT DIDN'T WORK ===== -->
+  <div class="process-block">
+    <span class="block-label label-rejected">Rejected Approaches</span>
+    <h3>What Didn't Work</h3>
+    <p>
+      As mentioned earlier, one approach I tried was to have more nonlinear areas across the entire stage, rather than just 
+      before the meltdown section. I thought by giving the player more options when going up, it would encourage repeated playthroughs 
+      if players wanted to obtain every collectible. In addition, it would allow for more creative opportunities for the mechanics and puzzle solving,
+      since the player could choose how they wanted to progress based on their current knowledge of the mechanics. However, we figured 
+      it would clash too much with the goals of the game. When trying to balance precision based platforming with more slow paced 
+      puzzle platforming, we needed the proper separation to take place in order to accomplish the goal.
+    </p>
+  </div>
+
+  <!-- ===== FINAL RESULT ===== -->
+  <div class="process-block">
+    <span class="block-label label-result">Final Result</span>
+    <h3>The Finished Space</h3>
+    <p>
+      The finished product is 5 levels, each introducing a simple mechanic before expanding on it
+      in new ways, requiring the player to adjust. The shift from
+      open, nonlinear exploration to tighter, linear pacing carry through the rest of the game, most
+      visibly when the pacing shifts after the "meltdown".
+    </p>
+    <div class="single-frame">
+  <video src="assets/images/ionize_gameplay.mp4" controls preload="none" poster="assets/images/ionize_gameplay_poster.jpg"></video>
+</div>
+  </div>
+
+  <!-- ===== WHAT I'D DO DIFFERENTLY (GROWTH) ===== -->
+  <div class="process-block" style="border-bottom:none;">
+    <span class="block-label label-growth">Reflection</span>
+    <h3>What I'd Do Differently Now</h3>
+    <p>
+      I would make sure I am more familiar with the precision of the character before starting this project again. In the past,
+      I learned about movement in level design through units of measurement, which could be best used to communicate certain distances 
+      a character can move. (For example, if a character's jump was one tile high, this could be my measurement of choice). This would
+      make it easier for me to explain exactly how each section is supposed to work, walking through the level step by step from 
+      the perspective of the player.
+    </p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; width:100%;">
+    <span>&copy; 2026 Matthew Palermo</span>
+    <a href="index.html#projects">← Back to all projects</a>
+  </div>
+</footer>
+
+</body>
+</html>
